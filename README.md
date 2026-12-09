@@ -34,7 +34,7 @@ Use PHP 8.2+, Composer 2, and MySQL 8+. PHP needs Laravel's standard extensions 
 | `GOOGLE_PLACES_API_KEY` | Optional. Enables Google Places Details for Maps URLs with a known Place ID. Use a server-restricted key with the Places API (New) enabled. [Places API](https://developers.google.com/maps/documentation/places/web-service/place-details) |
 | `STUDIO_AI_PROVIDER=ollama` | Optional local text-only AI provider. Run Ollama on the same host at port 11434 and install the `OLLAMA_MODEL`, for example `ollama pull llama3.2`. Use Gemini for image or scanned PDF extraction. |
 
-Set PHP's `upload_max_filesize` to at least `3M` and `post_max_size` to at least `12M` to accept three files per request. Set MySQL's `max_allowed_packet` to at least 8 MB. Keep real keys in `.env` or your hosting environment.
+Set PHP's `upload_max_filesize` to at least `3M` and `post_max_size` to at least `12M` to accept three files per request. Allow up to `120` seconds for multi-link imports and AI requests in PHP and your local server or proxy. Set MySQL's `max_allowed_packet` to at least 8 MB. Keep real keys in `.env` or your hosting environment.
 
 ## Build a site
 
